@@ -1,8 +1,8 @@
 class Rec < Formula
   desc "Run Recursive's Flint model locally and launch coding agents"
   homepage "https://github.com/recursive-oss/rec"
-  url "https://github.com/recursive-oss/rec/releases/download/v0.1.2/rec-darwin-arm64"
-  sha256 "cf7971cccbc657b1000ee80ee8de2817fe2b93ffb5f7c170b142adc1de41325b"
+  url "https://github.com/recursive-oss/rec/releases/download/v0.1.3/rec-darwin-arm64"
+  sha256 "f9914cffb8888fcef5ec83563b6eb687d00b22477c137cf2cf34df694e986a46"
   license "Apache-2.0"
 
   livecheck do
